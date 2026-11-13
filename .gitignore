@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data downloaded from Hugging Face (see README)
+dataset/
+
+# Files written at runtime
+expr/
+outputs/
+cache/
+*.log
+
+# Local secrets
+.env
+api_key_*.txt
+*key*.txt
+*.key
